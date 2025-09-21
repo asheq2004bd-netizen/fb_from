@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create New Account - Facebook</title>
+</head>
+<body style="text-align: center;">
+    <h2 style="color: blue;">Create a new account</h2>
+    <p>It’s quick and easy.</p>
+
+    <form action="/signup" method="post">
+        <input type="text" name="firstname" placeholder="First name" required>
+        <br><br>
+
+        <input type="text" name="lastname" placeholder="Surname" required>
+        <br><br>
+
+        <input type="text" name="email" placeholder="Mobile number or email address" required>
+        <br><br>
+
+        <input type="password" name="password" placeholder="New password" required>
+        <br><br>
+
+        <label>Date of birth:</label><br>
+        <select name="birth_day">
+            <option value="">Day</option>
+            <!-- 1 to 31 -->
+            <!-- You can add all days -->
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <!-- ... -->
+        </select>
+
+        <select name="birth_month">
+            <option value="">Month</option>
+            <option>Jan</option>
+            <option>Feb</option>
+            <option>Mar</option>
+            <!-- ... -->
+        </select>
+
+        <select name="birth_year">
+            <option value="">Year</option>
+            <option>2000</option>
+            <option>2001</option>
+            <option>2002</option>
+            <!-- ... -->
+        </select>
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="custom"> Custom
+        <br><br>
+
+        <input type="submit" value="Sign Up">
+    </form>
+</body>
+</html>
